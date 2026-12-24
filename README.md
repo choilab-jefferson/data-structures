@@ -10,7 +10,7 @@ Dynamic arrays, linked lists, stacks, circular queues, sets/maps, trees, heaps, 
 > - *Historical curriculum reference: VSU CSCI 287 (Fall 2019, Fall 2020)*
 
 
-### Module 1 — Linear & Associative Structures
+### Module 1: Linear & Associative Structures
 
 | Chapter | What you learn |
 |---|---|
@@ -19,14 +19,14 @@ Dynamic arrays, linked lists, stacks, circular queues, sets/maps, trees, heaps, 
 | [Stacks & Circular Queues](Chapter03_Stacks_and_Queues.ipynb) | RPN postfix evaluator, modulo ring buffer |
 | [Sets, Maps & Frequency Tables](Chapter04_Sets_and_Maps.ipynb) | `Counter`, hash lookup, $O(n)$ Two-Sum |
 
-### Module 2 — Trees & Priority Structures
+### Module 2: Trees & Priority Structures
 
 | Chapter | What you learn |
 |---|---|
 | [Binary Trees & Traversals](Chapter05_Trees_and_Traversals.ipynb) | Pre/in/post-order DFS, level-order BFS, height |
 | [Binary Heaps & Heapsort](Chapter06_Heaps_and_Priority_Queues.ipynb) | Array-backed min-heap sift-up/down, heapsort |
 
-### Module 3 — Prefix Trees & Graphs
+### Module 3: Prefix Trees & Graphs
 
 | Chapter | What you learn |
 |---|---|
