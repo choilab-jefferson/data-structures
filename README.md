@@ -6,7 +6,6 @@ Dynamic arrays, linked lists, stacks, circular queues, sets/maps, trees, heaps, 
 
 > **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/data-structures/#lecture-notes](https://qradiomics.com/courses/data-structures/#lecture-notes)
-> - *Historical curriculum reference: VSU CSCI 287 (Fall 2019, Fall 2020)*
 
 
 ### Module 1: Linear & Associative Structures
